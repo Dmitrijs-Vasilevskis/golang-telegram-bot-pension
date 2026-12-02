@@ -6,7 +6,7 @@ import (
 )
 
 const (
-	kkInstHost = "www.kkclip.com"
+	kkInstHost = "www.kirkstagram.com"
 	reelPath   = "/reel/%s/"
 )
 
